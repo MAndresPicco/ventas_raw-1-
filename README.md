@@ -1,12 +1,6 @@
 # ventas_raw-1-
-# Script de limpieza – Lenguaje M (Editor Avanzado)
 
-> Reemplazar TODO el contenido del Editor Avanzado por el siguiente código
-> (incluyendo el `let Origen = Table.FromRows(...) in Origen` que genera
-> Power BI automáticamente al cargar los datos manualmente). Debe quedar
-> un único bloque `let ... in`.
 
-```m
 let
     // Paso 1: Fuente de datos original, cargada manualmente vía "Especificar datos"
     // en Power BI Desktop. No se modifica: es el punto de partida crudo,
@@ -61,4 +55,4 @@ let
     })
 in
     TiparColumnas
-```
+
